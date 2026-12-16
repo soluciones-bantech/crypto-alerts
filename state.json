@@ -1,43 +1,43 @@
 {
-  "_last_run": 1797348680.2064507,
+  "_last_run": 1797406015.587158,
   "BTCUSDT": {
     "signal": "VENTA",
-    "price": 60042.01,
-    "updated": "2026-11-28T04:40:05.778489Z"
+    "price": 44251.92,
+    "updated": "2026-12-16T07:26:55.878578Z"
   },
   "ETHUSDT": {
-    "signal": "VENTA",
-    "price": 1664.92,
-    "updated": "2026-11-28T04:40:05.973524Z"
+    "signal": "MANTENER",
+    "price": 1392.88,
+    "updated": "2026-12-16T07:26:56.070276Z"
   },
   "BNBUSDT": {
     "signal": "MANTENER",
-    "price": 555.28,
-    "updated": "2026-11-28T04:40:06.148901Z"
+    "price": 431.09,
+    "updated": "2026-12-16T07:26:56.274049Z"
   },
   "SOLUSDT": {
     "signal": "MANTENER",
-    "price": 71.68,
-    "updated": "2026-11-28T04:40:06.321668Z"
+    "price": 55.3,
+    "updated": "2026-12-16T07:26:56.453736Z"
   },
   "XRPUSDT": {
-    "signal": "MANTENER",
-    "price": 0.9494,
-    "updated": "2026-11-28T04:40:06.513349Z"
+    "signal": "VENTA",
+    "price": 0.7395,
+    "updated": "2026-12-16T07:26:56.649196Z"
   },
   "ADAUSDT": {
     "signal": "MANTENER",
-    "price": 0.1478,
-    "updated": "2026-11-28T04:40:06.820138Z"
+    "price": 0.1202,
+    "updated": "2026-12-16T07:26:56.828901Z"
   },
   "DOGEUSDT": {
     "signal": "MANTENER",
-    "price": 0.0576,
-    "updated": "2026-11-28T04:40:06.991345Z"
+    "price": 0.04415,
+    "updated": "2026-12-16T07:26:57.022061Z"
   },
   "AVAXUSDT": {
-    "signal": "VENTA",
-    "price": 6.613,
-    "updated": "2026-11-28T04:40:07.160826Z"
+    "signal": "MANTENER",
+    "price": 5.575,
+    "updated": "2026-12-16T07:26:57.202271Z"
   }
 }
